@@ -31,7 +31,7 @@ Hazlo en un Mac, con `gh` y la cuenta del dueño. Solo esa cuenta puede crear ta
 
 El script pone el nombre definitivo al archivo, `MachBox-<versión>-macOS-AppleSilicon.dmg`, y agrega el SHA-256 a las notas. Las versiones con guion, como `1.1.0-beta.1`, se marcan como preliminares.
 
-Al publicar la primera versión definitiva, actualiza en el README la insignia *Beta* y las secciones *What works today* y *Before you use it*.
+Al publicar la primera versión definitiva, quita del README el aviso de que aún no ha salido. En cada versión, revisa *What works today* y la sección en español.
 
 ## Los archivos de cada versión
 

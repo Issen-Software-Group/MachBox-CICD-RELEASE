@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 MAL=0
 while IFS= read -r f; do
   case "$f" in
-    README.md|AGENTS.md|CLAUDE.md|GEMINI.md|.gitignore|.gitattributes|SECURITY.md|.github/CODEOWNERS|.github/ISSUE_TEMPLATE/*.yml|docs/*.md|scripts/*.sh|scripts/manifiesto.py) ;;
+    README.md|AGENTS.md|CLAUDE.md|GEMINI.md|.gitignore|.gitattributes|SECURITY.md|.github/CODEOWNERS|.github/ISSUE_TEMPLATE/*.yml|.github/assets/*.svg|.github/assets/*.jpg|docs/*.md|scripts/*.sh|scripts/manifiesto.py) ;;
     *) echo "No permitido: $f"; MAL=1 ;;
   esac
 done < <(git ls-files --cached --others --exclude-standard)
