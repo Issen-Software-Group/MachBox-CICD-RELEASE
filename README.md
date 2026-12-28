@@ -60,5 +60,5 @@ sudo /Applications/MachBox.app/Contents/Resources/desinstalar.sh
 <br>
 
 <div align="center">
-<sub>© 2026 <a href="https://issensoftware.com">Issen Software Group</a>. All rights reserved. MachBox is proprietary software.</sub>
+<sub>© 2026 <a href="https://issensoftware.com">Issen Software Group</a>. All rights reserved. MachBox is proprietary software.<br>This repository is only for downloads and reports. Please don't clone or fork it.</sub>
 </div>
