@@ -1,9 +1,6 @@
-# Los DMG van en Releases, no en el código
 *.dmg
 *.pkg
 *.app/
-SHA256SUMS*
-# Claves y certificados
 *.p12
 *.p8
 *.pem

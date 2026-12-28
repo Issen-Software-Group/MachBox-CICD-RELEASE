@@ -1,3 +1,1 @@
-# Gemini
-
-Lee y sigue [`AGENTS.md`](AGENTS.md).
+Read [`AGENTS.md`](AGENTS.md).

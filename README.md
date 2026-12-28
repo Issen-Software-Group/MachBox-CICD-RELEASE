@@ -1,103 +1,64 @@
 <div align="center">
 
-# MachBox — Public Releases
+<img alt="" src=".github/assets/logo.svg" width="148">
 
-**Every Mac app in its own box.**<br>
-Turn an app off and it disappears from your Mac. Turn it on and it continues where it was.
+# MachBox
 
-[![Latest version](https://img.shields.io/github/v/release/Issen-Software-Group/MachBox-CICD-RELEASE?include_prereleases&label=Latest%20version&color=1B1D3A)](../../releases)
-[![Platform](https://img.shields.io/badge/macOS-26%20or%20later-16a34a)](#requirements)
-[![Architecture](https://img.shields.io/badge/Apple%20silicon-only-ea580c)](#requirements)
-[![Status](https://img.shields.io/badge/Status-Beta-FF9F2E)](#before-you-use-it)
-[![License](https://img.shields.io/badge/License-Proprietary-64748b)](#license)
+Keep each Mac app, and everything it installs, in a box you can switch off.
 
-**A product of [Issen Software Group](https://issensoftware.com)**
+<a href="https://github.com/Issen-Software-Group/MachBox-CICD-RELEASE/releases/latest"><img alt="Download for Mac" src=".github/assets/download.svg" width="230"></a>
+
+<sub>macOS 26 or later · Apple silicon · <a href="README.es.md">Leer en español</a></sub>
 
 </div>
 
----
+> [!NOTE]
+> The first public version is not out yet. Click **Watch › Custom › Releases** above to hear about it.
 
-## Download
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/box-dark.svg">
+  <img alt="On: the app works as usual. Off: it is put away with its files. Erased: its files go with it." src=".github/assets/box-light.svg" width="100%">
+</picture>
 
-👉 **[Download MachBox from Releases](../../releases)**
+Mac apps leave files all over the system, and dragging one to the Trash doesn't remove them. MachBox finds those files and keeps them together with the app. Switch the box off when you don't need it, or erase it and the whole lot goes. Documents you saved in your own folders aren't touched.
 
-This repository holds only the installers. It contains no source code.
-
----
-
-## What it does
-
-A Mac app leaves data in your Library, services that start with the Mac, plug-ins in shared folders and installer receipts. Dragging it to the Trash leaves most of that behind.
-
-MachBox gathers all of it into a **box** that you can turn on, turn off or erase as one piece. The projects you saved in your own folders stay where they are.
-
-- **Boxes**: put in an app you already have, or install one from a DMG, ZIP, PKG or app file.
-- **Spaces**: group boxes, such as a DAW with its plug-ins, and switch them together.
-- **Saved states**: save how an app is now and return to it later.
-- **Complete erase**: remove the app with its data, services and receipts. MachBox first shows the files that look like yours.
-- **Apps stay intact**: MachBox does not modify or re-sign them.
-
-### What works today
-
-| Protection level | What it is for | Status |
-|---|---|---|
-| **Normal** | Keeping apps you trust together, and turning them on, off or erasing them | Available |
-| **Strict** | Stopping an app from reading or changing files that are not its own | Not available. It needs a permission from Apple, already requested |
-| **Isolated Mac** | Opening software you do not know in a separate virtual Mac | Included but **not proven**. Do not rely on it with real malware |
-
-MachBox does not accept apps that only run on Intel or apps with kernel extensions. The notes of each version say what was tested and what was not.
-
----
-
-## Requirements
-
-- A Mac with **Apple silicon**
-- **macOS 26** or later
+You can also group several boxes and switch them together, or save how an app is set up now and go back to it later.
 
 ## Install
 
-1. Download `MachBox-<version>-macOS-AppleSilicon.dmg`, open it and drag MachBox to **Applications**.
-2. Open MachBox and turn on its helper when it asks. macOS asks you to approve it in **System Settings › General › Login Items & Extensions**.
-3. Give MachBox **Full Disk Access** when it asks.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/install-dark.svg">
+  <img alt="Download the DMG, drag MachBox to Applications and open it" src=".github/assets/install-light.svg" width="100%">
+</picture>
 
-## Before you use it
+1. Go to the [latest version](https://github.com/Issen-Software-Group/MachBox-CICD-RELEASE/releases/latest) and download the `.dmg` file.
+2. Open it and drag MachBox to Applications.
+3. Open MachBox. It will ask you to turn on its helper and to give it Full Disk Access. It needs both to move an app's files.
 
-> [!IMPORTANT]
-> MachBox is a beta that moves real apps and data. **Make a Time Machine backup first** and start with an app you can reinstall. Do not box iLok if you depend on it for work today.
+MachBox moves apps and their files, so keep a Time Machine backup.
 
-> [!WARNING]
-> **MachBox does not protect you from malware.** It organizes apps you trust. An app in a box runs with your own permissions.
+## Good to know
 
-## Updates
+- MachBox isn't an antivirus. An app in a box can still do anything you can do on your Mac.
+- The Strict level isn't available yet. It needs a permission from Apple.
+- Intel-only apps and apps with kernel extensions aren't supported.
 
-Download the new version from [Releases](../../releases) and drag it to **Applications**, replacing the old one. Your boxes are kept outside the app. If a version needs anything else, its notes say so.
+## Update or uninstall
 
-## Uninstall
+MachBox tells you when there's a new version. You can also download it here and replace the old one in Applications; your boxes stay as they are.
 
-Take out or erase every box first, because your apps are inside. Then, in Terminal:
+To uninstall it, first take your apps out of their boxes. Then run this in Terminal:
 
 ```bash
 sudo /Applications/MachBox.app/Contents/Resources/desinstalar.sh
 ```
 
----
+## Help
 
-## Check your download
+[Open an issue](https://github.com/Issen-Software-Group/MachBox-CICD-RELEASE/issues/new/choose) if something goes wrong or you have an idea. They're public, so leave out anything personal. For security problems or anything private, write to [contactus@issensoftware.com](mailto:contactus@issensoftware.com).
 
-Every version published here is signed with an Apple Developer ID and notarized by Apple. Compare the SHA-256 with the one in the release notes or in `release-manifest.json`:
-
-```bash
-shasum -a 256 MachBox-*-macOS-AppleSilicon.dmg
-```
-
-## Problems and suggestions
-
-Open an [issue](../../issues/new/choose). English and Spanish are both fine. Issues are public: do not include personal data, serial numbers or licenses. For a security problem, see [SECURITY.md](SECURITY.md). For anything else private, write to [contactus@issensoftware.com](mailto:contactus@issensoftware.com).
-
-## License
-
-Proprietary software. You may install MachBox on your own Macs to evaluate it. You may not redistribute, modify or reverse engineer it, except where the law allows it. MachBox is provided as is, without warranty.
+<br>
 
 <div align="center">
-<sub>Copyright © 2026 <b>Issen Software Group</b>. All rights reserved.</sub>
+<sub>© 2026 <a href="https://issensoftware.com">Issen Software Group</a>. All rights reserved. MachBox is proprietary software.<br>This repository is only for downloads and reports. Please don't clone or fork it.</sub>
 </div>
