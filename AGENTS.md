@@ -1,6 +1,6 @@
 # Instrucciones para IAs
 
-Este es el repositorio **público** de releases de MachBox. Solo contiene documentación, estos scripts y los DMG que se suben a mano en Releases. El código está en un repositorio privado.
+Este es el repositorio **público** de releases de MachBox. Solo contiene documentación, estos scripts y, en Releases, los archivos de cada versión. El código está en un repositorio privado.
 
 ## Reglas
 
@@ -14,21 +14,40 @@ Este es el repositorio **público** de releases de MachBox. Solo contiene docume
 
 ## Publicar una versión
 
-Necesitas `gh` con la cuenta del dueño, porque solo esa cuenta puede crear tags aquí.
+Hazlo en un Mac, con `gh` y la cuenta del dueño. Solo esa cuenta puede crear tags aquí, y solo un Mac puede revisar la firma.
 
-1. Descarga a una carpeta nueva el DMG de esa misma versión desde los releases del repositorio privado de MachBox. Allí solo llega después de firmarse, notarizarse y pasar las comprobaciones. Copia el SHA-256 que aparece en sus notas y crea en la carpeta un `SHA256SUMS.txt` con esa suma, dos espacios y el nombre del archivo. No calcules tú esa suma a partir del DMG: así no comprobarías nada.
-2. Escribe las notas a partir de [`docs/RELEASE-TEMPLATE.md`](docs/RELEASE-TEMPLATE.md). Incluye solo lo que esté probado y di con claridad qué no lo está.
-3. Comprueba, sin publicar:
+1. Descarga a una carpeta nueva el DMG, `SHA256SUMS.txt` y `appcast.xml` de esa misma versión desde los releases del repositorio privado de MachBox. No calcules tú la suma a partir del DMG: así no comprobarías nada.
+2. Escribe las notas en inglés y en español a partir de [`docs/RELEASE-TEMPLATE.md`](docs/RELEASE-TEMPLATE.md). Incluye solo lo que esté probado y di con claridad qué no lo está.
+3. Comprueba, sin subir nada:
 
    ```bash
-   ./scripts/publicar.sh 0.1.0-beta.3 carpeta notas.md
+   ./scripts/publicar.sh 1.0.0 carpeta notas.en.md notas.es.md
    ```
 
-   En un Mac revisa la firma, la notarización, el equipo y la versión de la app. En otro sistema solo puede comparar las sumas, así que exige `SHA256SUMS.txt`. Si puedes, hazlo en un Mac.
-4. Muéstrale el resultado al dueño. Con su visto bueno, repite el comando con `--publicar`.
-5. Abre el release como lo vería un usuario y comprueba que el DMG se descarga y que su SHA-256 coincide.
+   Revisa la firma, la notarización, el equipo, la versión de la app y las sumas, y crea el manifiesto. Fuera de un Mac solo compara las sumas.
+4. Muéstrale el resultado al dueño. Con su visto bueno, repite el comando con `--borrador`.
+5. El dueño revisa el borrador en Releases y pulsa **Publish release**. En ese momento nace el tag y la app empieza a ofrecer la actualización.
+6. Comprueba lo que recibe un usuario: `python3 scripts/manifiesto.py publicado 1.0.0`
 
-El script pone el nombre definitivo al archivo, `MachBox-<versión>-macOS-AppleSilicon.dmg`, y agrega el SHA-256 a las notas. Las versiones con guion, como `0.1.0-beta.3`, se marcan como preliminares.
+El script pone el nombre definitivo al archivo, `MachBox-<versión>-macOS-AppleSilicon.dmg`, y agrega el SHA-256 a las notas. Las versiones con guion, como `1.1.0-beta.1`, se marcan como preliminares.
+
+Al publicar la primera versión definitiva, actualiza en el README la insignia *Beta* y las secciones *What works today* y *Before you use it*.
+
+## Los archivos de cada versión
+
+| Archivo | Quién lo crea | Para qué |
+|---|---|---|
+| `MachBox-<versión>-macOS-AppleSilicon.dmg` | El proceso de firma; aquí solo cambia de nombre | La app |
+| `appcast.xml` | El proceso de firma; se copia sin tocarlo | El actualizador de la app |
+| `release-manifest.json` | `publicar.sh` | Versión, tamaño, SHA-256 y cambios, con el esquema 2 de los demás repositorios de releases del dueño |
+
+- La app busca actualizaciones en `https://github.com/Issen-Software-Group/MachBox-CICD-RELEASE/releases/latest/download/appcast.xml`. Por eso **toda versión definitiva debe llevar `appcast.xml`**, y el script se niega a seguir si falta.
+- `appcast.xml` lleva la dirección y la firma del DMG. No cambies el contenido del DMG, el formato de su nombre ni el tag `v<versión>`: la actualización dejaría de funcionar.
+- `latest` omite las versiones preliminares: la app no las ofrece por esa vía, y en ellas `appcast.xml` puede faltar.
+- No escribas ni edites a mano ninguno de los dos archivos.
+- Las secciones `New` y `Fixes`, y `Novedades` y `Arreglos`, pasan al manifiesto. No les cambies el nombre.
+
+A diferencia de los demás repositorios de releases, aquí no se borran las versiones anteriores al publicar una nueva, y la comprobación la hace el script, no un workflow.
 
 ## Cambiar este repositorio
 
