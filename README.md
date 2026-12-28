@@ -39,7 +39,7 @@ MachBox moves apps and their files, so keep a Time Machine backup.
 
 ## Good to know
 
-- MachBox is free for non-commercial use only. To use it in paid work or in a company, write first to [contactus@issensoftware.com](mailto:contactus@issensoftware.com).
+- MachBox is free for non-commercial use only. If money is involved, such as paid work or a business, write first to [contactus@issensoftware.com](mailto:contactus@issensoftware.com).
 - MachBox isn't an antivirus. An app in a box can still do anything you can do on your Mac.
 - The Strict level isn't available yet, and it won't be part of the free use.
 - Intel-only apps and apps with kernel extensions aren't supported.
