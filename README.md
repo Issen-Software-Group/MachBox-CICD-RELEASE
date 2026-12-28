@@ -35,16 +35,13 @@ You can also group several boxes and switch them together, or save how an app is
 2. Open it and drag MachBox to Applications.
 3. Open MachBox. It will ask you to turn on its helper and to give it Full Disk Access. It needs both to move an app's files.
 
-Back up your Mac with Time Machine before you start, and try it first with an app you could easily reinstall.
+MachBox moves apps and their files, so keep a Time Machine backup.
 
 ## Good to know
 
 - MachBox isn't an antivirus. An app in a box can still do anything you can do on your Mac.
-- The Strict level doesn't work yet. We're waiting for a permission from Apple.
-- The isolated Mac, a separate virtual Mac, is included but we haven't been able to test it on a real one.
+- The Strict level isn't available yet. It needs a permission from Apple.
 - Intel-only apps and apps with kernel extensions aren't supported.
-
-The [release notes](https://github.com/Issen-Software-Group/MachBox-CICD-RELEASE/releases) list what we tested in each version.
 
 ## Update or uninstall
 

@@ -25,16 +25,13 @@ También puedes agrupar varias cajas para encenderlas y apagarlas a la vez, o gu
 2. Ábrelo y arrastra MachBox a Aplicaciones.
 3. Abre MachBox. Te pedirá activar su servicio auxiliar y darle Acceso total al disco. Necesita las dos cosas para mover los archivos de una app.
 
-Haz una copia con Time Machine antes de empezar, y pruébalo primero con una app que puedas reinstalar fácilmente.
+MachBox mueve apps y sus archivos, así que ten una copia con Time Machine.
 
 ## Conviene saber
 
 - MachBox no es un antivirus. Una app en su caja puede hacer lo mismo que tú en tu Mac.
-- El nivel Estricto todavía no funciona. Esperamos un permiso de Apple.
-- El Mac aislado, un Mac virtual aparte, viene incluido, pero no lo hemos podido probar en un equipo real.
+- El nivel Estricto todavía no está disponible. Necesita un permiso de Apple.
 - No admite apps solo para Intel ni con extensiones de kernel.
-
-Las [notas de cada versión](https://github.com/Issen-Software-Group/MachBox-CICD-RELEASE/releases) dicen qué probamos.
 
 ## Actualizar o desinstalar
 

@@ -17,24 +17,15 @@ Needs macOS 26 or later on a Mac with Apple silicon. Signed by Issen Software Gr
 
 - <Fix>
 
-## Before you use it
+## Limits
 
-**Make a Time Machine backup.** MachBox moves real apps and data. Start with an app you can reinstall.
+- <Real limit>
 
-**Do not use it to try something suspicious.** An app in a box runs with your own permissions.
+## Install
 
-## Install or update
+Download the `.dmg` file, open it and drag MachBox to Applications. Keep a Time Machine backup: MachBox moves apps and their files.
 
-1. Download the `.dmg`, open it and drag MachBox to **Applications**.
-2. Open MachBox and turn on its helper when it asks.
-3. Give it **Full Disk Access** when it asks.
-
-<Say whether it installs over the previous version. If not, explain what to do with the boxes.>
-
-## What works and what does not
-
-- <What was tested, and where>
-- <Known limit, or what was not tested>
+Found a problem? [Report it here](https://github.com/Issen-Software-Group/MachBox-CICD-RELEASE/issues/new/choose).
 ````
 
 ## `notas.es.md`
@@ -50,22 +41,13 @@ Necesita macOS 26 o posterior y un Mac con Apple silicon. Firmada por Issen Soft
 
 - <Arreglo>
 
-## Antes de usarla
+## Límites
 
-**Haz una copia con Time Machine.** MachBox mueve apps y datos reales. Empieza con una app que puedas reinstalar.
+- <Límite real>
 
-**No la uses para probar algo sospechoso.** Una app en su caja corre con tus mismos permisos.
+## Instalar
 
-## Instalar o actualizar
+Descarga el archivo `.dmg`, ábrelo y arrastra MachBox a Aplicaciones. Ten una copia con Time Machine: MachBox mueve apps y sus archivos.
 
-1. Descarga el archivo `.dmg`, ábrelo y arrastra MachBox a **Aplicaciones**.
-2. Abre MachBox y activa su servicio auxiliar cuando lo pida.
-3. Dale **Acceso total al disco** cuando lo pida.
-
-<Di si se puede instalar encima de la versión anterior. Si no, explica qué hacer con las cajas.>
-
-## Qué funciona y qué no
-
-- <Qué se probó y dónde>
-- <Límite conocido, o qué no se probó>
+¿Encontraste un problema? [Repórtalo aquí](https://github.com/Issen-Software-Group/MachBox-CICD-RELEASE/issues/new/choose).
 ````

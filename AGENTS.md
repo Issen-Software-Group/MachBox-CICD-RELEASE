@@ -19,7 +19,7 @@ Este es el repositorio **público** de releases de MachBox. Solo contiene docume
 Hazlo en un Mac, con `gh` y la cuenta del dueño. Solo esa cuenta puede crear tags aquí, y solo un Mac puede revisar la firma.
 
 1. Descarga a una carpeta nueva el DMG, `SHA256SUMS.txt` y `appcast.xml` de esa misma versión desde los releases del repositorio privado de MachBox. No calcules tú la suma a partir del DMG: así no comprobarías nada.
-2. Escribe las notas en inglés y en español a partir de [`docs/RELEASE-TEMPLATE.md`](docs/RELEASE-TEMPLATE.md). Incluye solo lo que esté probado y di con claridad qué no lo está.
+2. Escribe las notas en inglés y en español a partir de [`docs/RELEASE-TEMPLATE.md`](docs/RELEASE-TEMPLATE.md). Di qué trae y cuáles son sus límites reales. No anuncies algo que no se haya visto funcionar, y avísale al dueño qué queda sin probar en vez de escribirlo en las notas.
 3. Comprueba, sin subir nada:
 
    ```bash
