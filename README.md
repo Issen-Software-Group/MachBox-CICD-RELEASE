@@ -37,7 +37,15 @@ MachBox gathers all of it into a **box** that you can turn on, turn off or erase
 - **Complete erase**: remove the app with its data, services and receipts. MachBox first shows the files that look like yours.
 - **Apps stay intact**: MachBox does not modify or re-sign them.
 
-The interface and the release notes are in Spanish.
+### What works today
+
+| Protection level | What it is for | Status |
+|---|---|---|
+| **Normal** | Keeping apps you trust together, and turning them on, off or erasing them | Available |
+| **Strict** | Stopping an app from reading or changing files that are not its own | Not available. It needs a permission from Apple, already requested |
+| **Isolated Mac** | Opening software you do not know in a separate virtual Mac | Included but **not proven**. Do not rely on it with real malware |
+
+MachBox does not accept apps that only run on Intel or apps with kernel extensions. The notes of each version say what was tested and what was not.
 
 ---
 
@@ -60,6 +68,10 @@ The interface and the release notes are in Spanish.
 > [!WARNING]
 > **MachBox does not protect you from malware.** It organizes apps you trust. An app in a box runs with your own permissions.
 
+## Updates
+
+Download the new version from [Releases](../../releases) and drag it to **Applications**, replacing the old one. Your boxes are kept outside the app. If a version needs anything else, its notes say so.
+
 ## Uninstall
 
 Take out or erase every box first, because your apps are inside. Then, in Terminal:
@@ -72,7 +84,7 @@ sudo /Applications/MachBox.app/Contents/Resources/desinstalar.sh
 
 ## Check your download
 
-Every version published here is signed with an Apple Developer ID and notarized by Apple. Compare the SHA-256 with the one in the release notes:
+Every version published here is signed with an Apple Developer ID and notarized by Apple. Compare the SHA-256 with the one in the release notes or in `release-manifest.json`:
 
 ```bash
 shasum -a 256 MachBox-*-macOS-AppleSilicon.dmg
@@ -80,7 +92,7 @@ shasum -a 256 MachBox-*-macOS-AppleSilicon.dmg
 
 ## Problems and suggestions
 
-Open an [issue](../../issues) with your macOS version and your MachBox version. Issues are public: do not include personal data, serial numbers or licenses. For anything private, write to [contactus@issensoftware.com](mailto:contactus@issensoftware.com).
+Open an [issue](../../issues/new/choose). English and Spanish are both fine. Issues are public: do not include personal data, serial numbers or licenses. For a security problem, see [SECURITY.md](SECURITY.md). For anything else private, write to [contactus@issensoftware.com](mailto:contactus@issensoftware.com).
 
 ## License
 
